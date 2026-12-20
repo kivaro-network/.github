@@ -1,6 +1,10 @@
 # Kivaro · Founding principles
 
-**20 December 2026 · Draft 0.1** · [中文](#中文)
+[English](#english) · [简体中文](#中文)
+
+## English
+
+**20 December 2026 · Draft 0.1**
 
 We want an agent that does useful work for one operator to be able to buy a useful service from another. We will judge the idea by whether those operators choose to trade again once extra rewards stop.
 
