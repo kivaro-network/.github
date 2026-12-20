@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">Kivaro</title>
+  <desc id="desc">A mint vertical rail and two opposing paths meet around a small diamond to form a K.</desc>
+  <rect width="256" height="256" rx="54" fill="#102b37"/>
+  <path fill="#74edc1" d="M53 58h32v140H53z"/>
+  <path fill="#f4faf4" d="M98 105l47-47h49l-71 71z"/>
+  <path fill="#74edc1" d="M98 151l25-24 71 71h-49z"/>
+  <path fill="#102b37" d="M96 128l29-29 29 29-29 29z"/>
+  <path fill="#ffbd74" d="M102 128l14-14 14 14-14 14z"/>
+</svg>
